@@ -1,7 +1,5 @@
 # AI-Based Handwritten Digit Generation Using GAN
 
-https://colab.research.google.com/drive/1Ee7zfc8I8g6uzVfPm1PPCQhUlEimiVLS?usp=sharing
-
 ## Overview
 This repository contains a TensorFlow 2.x / Keras implementation of a Generative Adversarial Network (GAN) that learns to generate handwritten digit-like images from MNIST.
 
